@@ -6,3 +6,12 @@ dist
 .gitignore
 .DS_Store
 *.log
+
+*.env
+*.pem
+*.key
+credentials.json
+*credentials*.json
+service-account*.json
+id_rsa
+id_ed25519
