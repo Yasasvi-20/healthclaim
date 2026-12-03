@@ -632,6 +632,13 @@ def root():
 # Health
 # ============================================================
 
+
+
+@app.get("/version")
+def application_version():
+    import os
+    return {"version": os.getenv("BUILD_SHA", "development")}
+
 @app.get("/health")
 def health():
 

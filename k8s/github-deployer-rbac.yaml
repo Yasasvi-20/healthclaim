@@ -4,10 +4,10 @@ metadata:
   name: mediclaim-github-deployer
   namespace: mediclaim
 rules:
-  # Read and update only the backend deployment
+  # Read and update only the application deployments
   - apiGroups: ["apps"]
     resources: ["deployments"]
-    resourceNames: ["mediclaim-backend"]
+    resourceNames: ["mediclaim-backend", "mediclaim-frontend"]
     verbs: ["get", "patch", "update", "watch"]
 
   # Read ReplicaSets for deployment history and rollback

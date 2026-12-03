@@ -2,6 +2,9 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
+ARG BUILD_SHA=development
+ENV BUILD_SHA=${BUILD_SHA}
+
 COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
